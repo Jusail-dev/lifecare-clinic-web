@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LifeCare+ | Advanced Medical Care</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "slate-custom": "#64748b",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "12px",
+                        "lg": "16px",
+                        "xl": "24px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-header {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+        }
+
+        .hover-lift {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.1), 0 8px 10px -6px rgba(37, 99, 235, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Sticky Glassmorphism Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-3xl font-bold">medical_services</span>
+                <h1 class="text-2xl font-extrabold tracking-tight text-slate-900">LifeCare<span
+                        class="text-primary">+</span></h1>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold text-slate-custom hover:text-primary transition-colors"
+                    href="#home">Home</a>
+                <a class="text-sm font-semibold text-slate-custom hover:text-primary transition-colors"
+                    href="#services">Services</a>
+                <a class="text-sm font-semibold text-slate-custom hover:text-primary transition-colors"
+                    href="#about">About</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a class="bg-primary hover:bg-blue-700 text-white px-6 py-2.5 rounded font-bold text-sm transition-all shadow-lg shadow-primary/20"
+                    href="#appointment">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="pt-32 pb-20 px-6 overflow-hidden" id="home">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+                <div class="flex-1 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                        </span>
+                        Next-Gen Healthcare Technology
+                    </div>
+                    <h2 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] mb-6 tracking-tight">
+                        Your Health, <br /><span class="text-primary">Our Priority</span>
+                    </h2>
+                    <p class="text-lg text-slate-custom max-w-xl mb-10 leading-relaxed mx-auto lg:mx-0">
+                        Experience world-class healthcare with our expert medical team and state-of-the-art technology.
+                        Personalized treatments for a healthier tomorrow.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
+                        <a class="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded shadow-xl shadow-primary/25 hover:scale-105 transition-transform text-center"
+                            href="#appointment">
+                            Start Consultation
+                        </a>
+                        <a class="w-full sm:w-auto px-8 py-4 bg-white border border-slate-200 text-slate-900 font-bold rounded hover:bg-slate-50 transition-colors text-center"
+                            href="#services">
+                            View Services
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 relative">
+                    <div
+                        class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-primary/5 to-transparent rounded-full blur-3xl">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-2xl ring-8 ring-white/50">
+                        <img alt="Professional Doctor" class="w-full h-auto object-cover"
+                            data-alt="Modern medical facility with a friendly professional doctor smiling"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyM4eOJQZBIcoTRuJow-kQkNSapP4MCNlTM1apydiECMVaG9esd-4g-PzcyuJIwRpO_rLrSLWqUhGjWbjazLVkLypSqx-ekgMZm1OAD0adVPBasdYPARTnSCar4gUVn0Xd9EwmKgYwFfWufwdFup7ab3Lmn9DMZhvrtIljIpkiHTgiDO9WGlP_1I_IcwTqd0We7ygegvenFU1DJJPjUtqkqJhAp9Z2bViCSpMiRQ2H8XfiXMWPzhIBgmwHaTznV08DzMTjrGlS1hUk" />
+                    </div>
+                    <!-- Stats Floating Card -->
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white p-6 rounded shadow-2xl border border-slate-100 hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-primary/10 p-3 rounded">
+                                <span class="material-symbols-outlined text-primary">group</span>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-slate-900">15k+</p>
+                                <p class="text-xs font-semibold text-slate-custom uppercase tracking-wide">Happy
+                                    Patients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Grid Section -->
+        <section class="py-24 bg-white dark:bg-background-dark px-6" id="services">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-primary font-bold text-sm uppercase tracking-widest mb-3">Our Expertise</h3>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900">Comprehensive Medical Solutions</h2>
+                    <div class="w-20 h-1.5 bg-primary mx-auto mt-6 rounded-full"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- General Medicine -->
+                    <div
+                        class="p-8 rounded-lg bg-background-light border border-slate-100 hover-lift group cursor-pointer">
+                        <div
+                            class="w-14 h-14 bg-white rounded flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">stethoscope</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-slate-900">General Medicine</h4>
+                        <p class="text-slate-custom leading-relaxed">
+                            Comprehensive primary care focusing on health promotion, disease prevention, and expert
+                            chronic condition management.
+                        </p>
+                    </div>
+                    <!-- Pediatrics -->
+                    <div
+                        class="p-8 rounded-lg bg-background-light border border-slate-100 hover-lift group cursor-pointer">
+                        <div
+                            class="w-14 h-14 bg-white rounded flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">child_care</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-slate-900">Pediatrics</h4>
+                        <p class="text-slate-custom leading-relaxed">
+                            Specialized healthcare for infants, children, and adolescents delivered with patience, care,
+                            and medical excellence.
+                        </p>
+                    </div>
+                    <!-- Diagnostics -->
+                    <div
+                        class="p-8 rounded-lg bg-background-light border border-slate-100 hover-lift group cursor-pointer">
+                        <div
+                            class="w-14 h-14 bg-white rounded flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">biotech</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-slate-900">Diagnostics</h4>
+                        <p class="text-slate-custom leading-relaxed">
+                            Advanced laboratory testing and imaging services using the latest digital technology for
+                            accurate and fast results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Appointment Section -->
+        <section class="py-24 px-6 bg-slate-50" id="appointment">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white rounded-xl shadow-2xl shadow-slate-200 overflow-hidden border border-slate-100">
+                    <div class="bg-primary p-8 text-center">
+                        <h2 class="text-3xl font-extrabold text-white mb-2">Book an Appointment</h2>
+                        <p class="text-blue-100">Secure your consultation with our medical specialists</p>
+                    </div>
+                    <form id="appointment-form" class="p-8 md:p-12 space-y-6" method="POST" action=""></form>
+                        <!-- Use Your Formsspree ID Here -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-slate-900 ml-1" for="patient-name">Full
+                                    Name</label>
+                                <input id="patient-name" name="patient_name"
+                                    class="w-full rounded border-slate-200 focus:ring-primary focus:border-primary px-4 py-3 placeholder:text-slate-300"
+                                    placeholder="John Doe" type="text" required />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-slate-900 ml-1" for="patient-email">Email
+                                    Address</label>
+                                <input id="patient-email" name="patient_email"
+                                    class="w-full rounded border-slate-200 focus:ring-primary focus:border-primary px-4 py-3 placeholder:text-slate-300"
+                                    placeholder="john@example.com" type="email" required />
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-slate-900 ml-1" for="appointment-date">Preferred
+                                    Date</label>
+                                <input id="appointment-date" name="appointment_date"
+                                    class="w-full rounded border-slate-200 focus:ring-primary focus:border-primary px-4 py-3 text-slate-500"
+                                    type="date" required />
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-bold text-slate-900 ml-1" for="appointment-time">Preferred
+                                    Time</label>
+                                <select id="appointment-time" name="appointment_time"
+                                    class="w-full rounded border-slate-200 focus:ring-primary focus:border-primary px-4 py-3 text-slate-500"
+                                    required>
+                                    <option value="" disabled selected>Select a time slot</option>
+                                    <option value="Morning (08:00 - 12:00)">Morning (08:00 - 12:00)</option>
+                                    <option value="Afternoon (12:00 - 16:00)">Afternoon (12:00 - 16:00)</option>
+                                    <option value="Evening (16:00 - 20:00)">Evening (16:00 - 20:00)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-slate-900 ml-1" for="patient-message">Message / Medical
+                                Concern</label>
+                            <textarea id="patient-message" name="patient_message"
+                                class="w-full rounded border-slate-200 focus:ring-primary focus:border-primary px-4 py-3 placeholder:text-slate-300"
+                                placeholder="Briefly describe your symptoms or reason for visit..." rows="4"
+                                required></textarea>
+                        </div>
+                        <button id="submit-btn"
+                            class="w-full bg-primary hover:bg-blue-700 text-white font-extrabold py-4 rounded-lg transition-all shadow-xl shadow-primary/20 flex items-center justify-center gap-2 group"
+                            type="submit">
+                            <span id="btn-label">Confirm Appointment</span>
+                            <span
+                                class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">calendar_today</span>
+                        </button>
+                    </form>
+                    <!-- Success Message (hidden by default) -->
+                    <div id="form-success" class="hidden p-8 md:p-12 text-center">
+                        <div class="flex justify-center mb-6">
+                            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
+                                <span class="material-symbols-outlined text-green-600 text-5xl">check_circle</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mb-3">Appointment Requested!</h3>
+                        <p class="text-slate-custom leading-relaxed">Thank you! The doctor will contact you soon to
+                            confirm your appointment details.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Minimalist Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-2xl font-bold">medical_services</span>
+                <span class="text-xl font-extrabold tracking-tight text-slate-900">LifeCare<span
+                        class="text-primary">+</span></span>
+            </div>
+            <p class="text-slate-custom text-sm font-medium">
+                © 2024 LifeCare+ Medical Center. All rights reserved.
+            </p>
+            <div class="flex items-center gap-6">
+                <a class="text-slate-custom hover:text-primary transition-colors" href="#">
+                    <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+                        </path>
+                    </svg>
+                </a>
+                <a class="text-slate-custom hover:text-primary transition-colors" href="#">
+                    <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script>
+            (function () {
+                const form = document.getElementById('appointment-form');
+                const successBox = document.getElementById('form-success');
+                const submitBtn = document.getElementById('submit-btn');
+                const btnLabel = document.getElementById('btn-label');
+
+                form.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+
+                    // Show loading state
+                    submitBtn.disabled = true;
+                    btnLabel.textContent = 'Sending...';
+
+                    const data = new FormData(form);
+
+                    try {
+                        const response = await fetch(form.action, {
+                            method: form.method,
+                            body: data,
+                            headers: { 'Accept': 'application/json' }
+                        });
+
+                        if (response.ok) {
+                            // Hide form, show success message
+                            form.style.display = 'none';
+                            successBox.classList.remove('hidden');
+                        } else {
+                            const errorData = await response.json();
+                            const msg = (errorData && errorData.errors)
+                                ? errorData.errors.map(err => err.message).join(', ')
+                                : 'Something went wrong. Please try again.';
+                            alert('Error: ' + msg);
+                            submitBtn.disabled = false;
+                            btnLabel.textContent = 'Confirm Appointment';
+                        }
+                    } catch (err) {
+                        alert('Network error. Please check your connection and try again.');
+                        submitBtn.disabled = false;
+                        btnLabel.textContent = 'Confirm Appointment';
+                    }
+                });
+            })();
+    </script>
+
+</body>
+
+</html>
